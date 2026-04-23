@@ -4,25 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us - Urban Industries, Inc.</title>
-  <meta name="description" content="Contact Urban Industries in Galion, Ohio. Phone: 800-537-2807. Request quotes for SIPs, enclosures, patio covers, and custom fabrication.">
-  <link rel="stylesheet" href="assets/css/main.css">
+  <meta name="description" content="Contact Urban Industries in Galion, Ohio. Phone: 800-537-2807. Request quotes for SIPs, sunrooms, patio covers, awnings, bulk bags, and custom fabrication.">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/lp.css">
 </head>
 <body>
 
 <div class="scroll-progress" aria-hidden="true"></div>
 
 <nav class="nav" aria-label="Main navigation">
-  <a href="index.html" class="nav-logo">Urban <span>Industries</span></a>
+  <a href="/" class="nav-logo">Urban <span>Industries</span></a>
   <ul class="nav-links" id="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="products.html">Products</a></li>
-    <li><a href="downloads.html">Downloads</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="careers.html">Careers</a></li>
-    <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+    <li><a href="/">Home</a></li>
+    <li><a href="/products.html">Products</a></li>
+    <li><a href="/downloads.html">Downloads</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/careers.html">Careers</a></li>
+    <li><a href="/contact.html" class="nav-cta">Contact Us</a></li>
   </ul>
   <button class="nav-mobile-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+    </svg>
   </button>
 </nav>
 
@@ -45,29 +48,82 @@
         <div class="reveal">
           <p class="section-label">Send a Message</p>
           <h2 class="section-title section-title-light" id="contact-main">Request a Quote</h2>
-          <p class="section-body section-body-light" style="margin-bottom:2rem;">Fill out the form and a member of our team will get back to you promptly.</p>
+          <p class="section-body section-body-light" style="margin-bottom:2rem;">Tell us what you need. A member of our team will get back to you within one business day.</p>
         </div>
-        <form class="contact-form reveal reveal-delay-1" novalidate aria-label="Contact form">
-          <div class="form-group">
-            <label class="form-label" for="name" style="color:rgba(255,255,255,0.8);">Your Name <span style="color:var(--color-cta)" aria-label="required">*</span></label>
-            <input class="form-input" id="name" type="text" name="name" required placeholder="John Smith" autocomplete="name" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.15);color:#fff;">
+
+        <form class="contact-form reveal reveal-delay-1" id="contactForm" novalidate aria-label="Contact form">
+          <input type="hidden" name="utm_source"   id="field_utm_source">
+          <input type="hidden" name="utm_medium"   id="field_utm_medium">
+          <input type="hidden" name="utm_campaign" id="field_utm_campaign">
+          <input type="hidden" name="utm_term"     id="field_utm_term">
+          <input type="hidden" name="utm_content"  id="field_utm_content">
+          <input type="hidden" name="gclid"        id="field_gclid">
+          <input type="hidden" name="page_url"     id="field_page_url">
+          <input type="hidden" name="referrer"     id="field_referrer">
+          <input type="hidden" name="icp"          id="field_icp">
+          <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;">
+            <label for="field_website">Website (leave blank)</label>
+            <input id="field_website" name="website" type="text" tabindex="-1" autocomplete="off">
           </div>
+
           <div class="form-group">
-            <label class="form-label" for="email" style="color:rgba(255,255,255,0.8);">Email Address <span style="color:var(--color-cta)" aria-label="required">*</span></label>
-            <input class="form-input" id="email" type="email" name="email" required placeholder="john@company.com" autocomplete="email" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.15);color:#fff;">
+            <label class="form-label" for="field_name">Your Name <span class="req" aria-label="required">*</span></label>
+            <input class="form-input" id="field_name" name="name" type="text" required autocomplete="name" placeholder="John Smith">
           </div>
+
           <div class="form-group">
-            <label class="form-label" for="subject" style="color:rgba(255,255,255,0.8);">Subject</label>
-            <input class="form-input" id="subject" type="text" name="subject" placeholder="Quote Request - SIPs" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.15);color:#fff;">
+            <label class="form-label" for="field_email">Email Address <span class="req" aria-label="required">*</span></label>
+            <input class="form-input" id="field_email" name="email" type="email" required autocomplete="email" placeholder="john@company.com">
           </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="field_phone">Phone <span class="form-optional">(optional)</span></label>
+              <input class="form-input" id="field_phone" name="phone" type="tel" autocomplete="tel" placeholder="555-123-4567">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="field_company">Company <span class="form-optional">(optional)</span></label>
+              <input class="form-input" id="field_company" name="company" type="text" autocomplete="organization" placeholder="Your company">
+            </div>
+          </div>
+
           <div class="form-group">
-            <label class="form-label" for="message" style="color:rgba(255,255,255,0.8);">Your Message</label>
-            <textarea class="form-textarea" id="message" name="message" placeholder="Tell us about your project..." style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.15);color:#fff;"></textarea>
+            <label class="form-label" for="field_product">What can we help you with? <span class="req" aria-label="required">*</span></label>
+            <select class="form-input" id="field_product" name="product" required>
+              <option value="">Select one...</option>
+              <option value="sips">SIPs &mdash; Structural Insulated Panels</option>
+              <option value="enclosures">Sunroom / Aluminum Enclosure</option>
+              <option value="covers">Patio Cover</option>
+              <option value="awnings">Aluminum Awning</option>
+              <option value="bulk-bags">Bulk Bags</option>
+              <option value="custom">Custom Fabrication</option>
+              <option value="career">Career / Employment</option>
+              <option value="general">General Inquiry</option>
+            </select>
           </div>
-          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            Send Message
+
+          <div class="form-group">
+            <label class="form-label" for="field_message">Your Message <span class="form-optional">(tell us about your project)</span></label>
+            <textarea class="form-textarea" id="field_message" name="message" rows="4" placeholder="Tell us about your project &mdash; size, timeline, location, anything that will help us quote accurately."></textarea>
+          </div>
+
+          <div class="form-group form-consent">
+            <label for="field_consent">
+              <input type="checkbox" id="field_consent" name="consent" required>
+              <span>I agree to be contacted by Urban Industries about this inquiry. <span class="req" aria-label="required">*</span></span>
+            </label>
+          </div>
+
+          <button type="submit" id="submitBtn" class="btn-primary" style="width:100%;justify-content:center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+            <span class="btn-label">Send Message</span>
+            <span class="btn-loading" style="display:none;">Sending...</span>
           </button>
+
+          <div id="formStatus" role="status" aria-live="polite" style="margin-top:1rem;"></div>
         </form>
       </div>
 
@@ -125,9 +181,9 @@
               <p class="contact-row-label">Business Hours</p>
               <p class="contact-row-value">
                 <strong style="color:rgba(255,255,255,0.6)">Shipping &amp; Receiving</strong><br>
-                Monday-Thursday, 8:00am-3:30pm EST<br>
+                Monday&ndash;Thursday, 8:00am&ndash;3:30pm EST<br>
                 <strong style="color:rgba(255,255,255,0.6)">Office</strong><br>
-                Monday-Friday, 8:00am-5:00pm EST
+                Monday&ndash;Friday, 8:00am&ndash;5:00pm EST
               </p>
             </div>
           </div>
@@ -148,20 +204,20 @@
       <div>
         <p class="footer-heading">Products</p>
         <ul class="footer-links">
-          <li><a href="products/sips.html">SIPs</a></li>
-          <li><a href="products/enclosures.html">Enclosures</a></li>
-          <li><a href="products/covers.html">Patio Covers</a></li>
-          <li><a href="products/polydeck.html">Polydeck</a></li>
-          <li><a href="products/newroof.html">NewRoof</a></li>
+          <li><a href="/products/sips.html">SIPs</a></li>
+          <li><a href="/sunrooms.html">Sunrooms</a></li>
+          <li><a href="/patio-covers.html">Patio Covers</a></li>
+          <li><a href="/awnings.html">Awnings</a></li>
+          <li><a href="/landscape-bulk-bags.html">Bulk Bags</a></li>
         </ul>
       </div>
       <div>
         <p class="footer-heading">Company</p>
         <ul class="footer-links">
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="careers.html">Careers</a></li>
-          <li><a href="downloads.html">Downloads</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/careers.html">Careers</a></li>
+          <li><a href="/downloads.html">Downloads</a></li>
+          <li><a href="/contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
@@ -174,12 +230,123 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2024 Urban Industries, Inc. All rights reserved.</p>
+      <p>&copy; 2026 Urban Industries, Inc. All rights reserved.</p>
       <p>Galion, Ohio &bull; Est. before WWII</p>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<script>
+(function() {
+  "use strict";
+  var ICP_BY_PATH = {
+    "/sips-commercial":          "gc-commercial",
+    "/sips-residential-builder": "gc-residential",
+    "/sips-home-addition":       "homeowner-sips",
+    "/sunrooms":                 "homeowner-sunroom",
+    "/patio-covers":             "homeowner-cover",
+    "/awnings":                  "homeowner-awning",
+    "/landscape-bulk-bags":      "landscape-supplier"
+  };
+  var params = new URLSearchParams(window.location.search);
+  var stored = {};
+  try { stored = JSON.parse(sessionStorage.getItem("urban_attribution") || "{}"); } catch(e){}
+  var refDom = "";
+  try { refDom = document.referrer ? new URL(document.referrer).hostname : ""; } catch(e){}
+  function pick(k, fb) { return params.get(k) || stored[k] || fb || ""; }
+  var attr = {
+    utm_source:   pick("utm_source",   refDom.indexOf("google") >= 0 ? "google" : refDom),
+    utm_medium:   pick("utm_medium",   params.get("gclid") ? "cpc" : (refDom ? "referral" : "direct")),
+    utm_campaign: pick("utm_campaign"),
+    utm_term:     pick("utm_term"),
+    utm_content:  pick("utm_content"),
+    gclid:        pick("gclid"),
+  };
+  try { sessionStorage.setItem("urban_attribution", JSON.stringify(attr)); } catch(e){}
+  function setF(id, v) { var el = document.getElementById(id); if (el) el.value = v || ""; }
+  function fill() {
+    setF("field_utm_source", attr.utm_source);
+    setF("field_utm_medium", attr.utm_medium);
+    setF("field_utm_campaign", attr.utm_campaign);
+    setF("field_utm_term", attr.utm_term);
+    setF("field_utm_content", attr.utm_content);
+    setF("field_gclid", attr.gclid);
+    setF("field_page_url", window.location.href);
+    setF("field_referrer", document.referrer || "");
+    var p = window.location.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+    setF("field_icp", ICP_BY_PATH[p] || "unknown");
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fill);
+  else fill();
+})();
+(function() {
+  "use strict";
+  var form = document.getElementById("contactForm");
+  if (!form) return;
+  var btn = document.getElementById("submitBtn");
+  var status = document.getElementById("formStatus");
+  form.addEventListener("submit", async function(e) {
+    e.preventDefault();
+    var hp = document.getElementById("field_website");
+    if (hp && hp.value) return;
+    var data = {};
+    new FormData(form).forEach(function(v, k) { data[k] = v; });
+    if (!data.name || !data.email || !data.consent || !data.product) {
+      showError("Please fill in the required fields (name, email, product, consent).");
+      return;
+    }
+    setLoading(true);
+    try {
+      var res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      });
+      var json = await res.json().catch(function(){ return {}; });
+      if (res.ok) {
+        form.style.display = "none";
+        status.innerHTML = '<div class="form-success"><div class="form-success-title">Thanks &mdash; we got your message.</div><div class="form-success-body">A member of our team will get back to you within one business day. For anything urgent, call <a href="tel:8005372807">800-537-2807</a>.</div></div>';
+        fireConv(data);
+        try { status.scrollIntoView({ behavior: "smooth", block: "center" }); } catch(e){}
+      } else {
+        showError(json.error || "Something went wrong. Please call 800-537-2807.");
+      }
+    } catch (err) {
+      console.error(err);
+      showError("Network error. Please call 800-537-2807.");
+    } finally {
+      setLoading(false);
+    }
+  });
+  function setLoading(on) {
+    btn.disabled = on;
+    btn.style.opacity = on ? ".7" : "1";
+    var l = btn.querySelector(".btn-label"), ld = btn.querySelector(".btn-loading");
+    if (l) l.style.display = on ? "none" : "inline";
+    if (ld) ld.style.display = on ? "inline" : "none";
+  }
+  function showError(m) {
+    status.innerHTML = '<div class="form-error">' + esc(m) + '</div>';
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function(c){ return { "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]; });
+  }
+  function fireConv(data) {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("event", "conversion", {
+      send_to: "AW-XXXXXXXXX/AAAAA_BBBBBBB",
+      value: 1.0,
+      currency: "USD"
+    });
+    window.gtag("event", "generate_lead", {
+      product: data.product || "",
+      icp: data.icp || "",
+      campaign: data.utm_campaign || "",
+      source: data.utm_source || ""
+    });
+  }
+})();
+</script>
+<script src="/assets/js/main.js"></script>
 </body>
 </html>
