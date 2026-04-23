@@ -1,0 +1,507 @@
+/* ==========================================================================
+   Urban Industries — Landing Page styles
+   Loaded on every LP. Adds (a) new components used by LPs and
+   (b) light-theme overrides scoped to body.page-light.
+   ========================================================================== */
+
+
+/* ------------- Trust bar (thin strip under hero) ------------- */
+
+.trust-bar {
+  background: #0F172A;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 14px 24px;
+}
+.trust-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 32px;
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.7);
+  letter-spacing: 0.05em;
+}
+.trust-item {
+  display: inline-flex;
+  align-items: center;
+}
+.trust-item strong { color: #EA580C; font-weight: 700; }
+.trust-item + .trust-item {
+  position: relative;
+  padding-left: 32px;
+}
+.trust-item + .trust-item::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 50%;
+  transform: translateY(-50%);
+  width: 4px; height: 4px; border-radius: 999px;
+  background: rgba(255,255,255,0.25);
+}
+
+
+/* ------------- Feature list variant (larger) ------------- */
+
+.feature-list-large li {
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  padding: 10px 0;
+}
+.feature-list-large li svg {
+  color: #EA580C;
+  margin-right: 14px;
+  flex-shrink: 0;
+}
+
+
+/* ------------- Proof card (photo + quote) ------------- */
+
+.proof-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-top: 2rem;
+}
+.proof-card-photo {
+  min-height: 320px;
+  background: linear-gradient(135deg, #1E293B 0%, #334155 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.proof-photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  color: rgba(255,255,255,0.3);
+  font-size: 0.8125rem;
+  font-style: italic;
+  text-align: center;
+  padding: 24px;
+}
+.proof-photo-placeholder svg { color: rgba(234,88,12,0.4); }
+.proof-card-body {
+  padding: 40px;
+  display: flex;
+  align-items: center;
+}
+.proof-quote {
+  margin: 0;
+  border-left: 3px solid #EA580C;
+  padding-left: 20px;
+}
+.proof-quote p {
+  margin: 0 0 14px;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.85);
+  font-style: italic;
+}
+.proof-quote cite {
+  color: rgba(255,255,255,0.55);
+  font-style: normal;
+  font-size: 0.875rem;
+}
+@media (max-width: 768px) {
+  .proof-card { grid-template-columns: 1fr; }
+  .proof-card-photo { min-height: 220px; }
+  .proof-card-body { padding: 28px; }
+}
+
+
+/* ------------- FAQ ------------- */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.faq-item {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 22px 26px;
+}
+.faq-q {
+  margin: 0 0 10px;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  letter-spacing: -0.005em;
+}
+.faq-a {
+  margin: 0;
+  color: rgba(255,255,255,0.72);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+
+/* ------------- Inquire (form section) ------------- */
+
+.inquire-contact {
+  margin-top: 1.75rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.inquire-row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.inquire-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: rgba(234,88,12,0.12);
+  color: #EA580C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.inquire-label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.inquire-value {
+  font-size: 0.9375rem;
+  color: rgba(255,255,255,0.85);
+}
+.inquire-value a {
+  color: #FFFFFF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+
+/* ------------- Form extras ------------- */
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (max-width: 560px) {
+  .form-row { grid-template-columns: 1fr; }
+}
+
+.form-optional {
+  color: rgba(255,255,255,0.45);
+  font-weight: 400;
+  font-size: 0.8125rem;
+}
+.req { color: #EA580C; }
+
+.form-consent label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.form-consent input[type="checkbox"] {
+  margin-top: 3px;
+  flex-shrink: 0;
+  accent-color: #EA580C;
+  width: 16px;
+  height: 16px;
+}
+
+.form-success {
+  background: rgba(16,185,129,0.08);
+  border: 1px solid rgba(16,185,129,0.3);
+  border-radius: 12px;
+  padding: 24px;
+  color: #fff;
+}
+.form-success-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #4ade80;
+  margin-bottom: 8px;
+}
+.form-success-body { color: rgba(255,255,255,0.8); font-size: 0.9375rem; }
+.form-success-body a { color: #EA580C; font-weight: 600; text-decoration: none; }
+
+.form-error {
+  background: rgba(239,68,68,0.08);
+  border: 1px solid rgba(239,68,68,0.3);
+  border-radius: 12px;
+  padding: 16px;
+  color: #fca5a5;
+  font-size: 0.9375rem;
+}
+
+
+/* ------------- Section-label spacing on LPs ------------- */
+
+.section-title-dark {
+  color: #0F172A;
+}
+.section-body-dark {
+  color: rgba(15,23,42,0.75);
+}
+.card-title-dark { color: #0F172A; }
+.card-text-dark { color: rgba(15,23,42,0.7); }
+
+
+/* ==========================================================================
+   LIGHT THEME
+   All overrides are scoped to body.page-light so they only apply to
+   homeowner-facing LPs (sips-home-addition, sunrooms, patio-covers, awnings).
+   Pairs with main.css from the existing site.
+   ========================================================================== */
+
+body.page-light {
+  background: #FDF8F3;
+  color: #1C1917;
+}
+
+/* Navigation */
+body.page-light .nav {
+  background: rgba(253, 248, 243, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(28,25,23,0.08);
+}
+body.page-light .nav-logo {
+  color: #0F172A;
+}
+body.page-light .nav-logo span {
+  color: #EA580C;
+}
+body.page-light .nav-links a {
+  color: rgba(15,23,42,0.75);
+}
+body.page-light .nav-links a:hover {
+  color: #EA580C;
+}
+body.page-light .nav-cta {
+  background: #EA580C;
+  color: #FFFFFF;
+  border-color: #EA580C;
+}
+body.page-light .nav-cta:hover {
+  background: #C2410C;
+  color: #FFFFFF;
+}
+body.page-light .nav-mobile-toggle { color: #1C1917; }
+
+/* Scroll progress */
+body.page-light .scroll-progress {
+  background: #EA580C;
+}
+
+/* Hero (light earth-tone gradients set inline per page) */
+body.page-light .hero-eyebrow { color: rgba(15,23,42,0.7); }
+body.page-light .hero-eyebrow-line {
+  background: linear-gradient(90deg, #EA580C, rgba(234,88,12,0));
+}
+body.page-light .hero-title {
+  color: #0F172A;
+  text-shadow: 0 2px 24px rgba(253,248,243,0.6);
+}
+body.page-light .hero-title em {
+  color: #EA580C;
+  font-style: italic;
+  font-weight: inherit;
+}
+body.page-light .hero-subtitle {
+  color: rgba(15,23,42,0.72);
+}
+body.page-light .hero-overlay {
+  background: linear-gradient(180deg, rgba(253,248,243,0) 0%, rgba(253,248,243,0.5) 100%);
+}
+body.page-light .hero-grid-overlay {
+  background-image: linear-gradient(rgba(28,25,23,0.04) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(28,25,23,0.04) 1px, transparent 1px);
+}
+body.page-light .deco-circle {
+  background: radial-gradient(circle, rgba(234,88,12,0.12) 0%, rgba(234,88,12,0) 70%);
+}
+body.page-light .scroll-hint {
+  color: rgba(15,23,42,0.55);
+}
+
+/* Buttons */
+body.page-light .btn-primary {
+  background: #EA580C;
+  color: #FFFFFF;
+  border-color: #EA580C;
+}
+body.page-light .btn-primary:hover {
+  background: #C2410C;
+  border-color: #C2410C;
+}
+body.page-light .btn-secondary {
+  background: rgba(15,23,42,0.05);
+  color: #0F172A;
+  border-color: rgba(15,23,42,0.18);
+}
+body.page-light .btn-secondary:hover {
+  background: rgba(15,23,42,0.09);
+  border-color: rgba(15,23,42,0.28);
+}
+body.page-light .btn-white {
+  background: #0F172A;
+  color: #FFFFFF;
+  border-color: #0F172A;
+}
+body.page-light .btn-white:hover {
+  background: #1E293B;
+}
+
+/* Chapters — light pages override all chapter variants to warm tones */
+body.page-light .chapter-dark,
+body.page-light .chapter-light {
+  background: #FDF8F3;
+  color: #1C1917;
+}
+body.page-light .chapter-mid,
+body.page-light .chapter-cream {
+  background: #F5EBDC;
+  color: #1C1917;
+}
+body.page-light .chapter-steel {
+  background: #EBDDC7;
+  color: #1C1917;
+}
+body.page-light .section-label {
+  color: #B45309;
+}
+body.page-light .section-title-light {
+  color: #0F172A;
+}
+body.page-light .section-body-light {
+  color: rgba(15,23,42,0.75);
+}
+
+/* Cards */
+body.page-light .card {
+  background: #FFFFFF;
+  border: 1px solid rgba(28,25,23,0.08);
+  box-shadow: 0 1px 3px rgba(28,25,23,0.04);
+}
+body.page-light .card:hover {
+  border-color: #EA580C;
+  box-shadow: 0 4px 24px rgba(234,88,12,0.08);
+}
+body.page-light .card-icon {
+  background: rgba(234,88,12,0.1);
+  color: #EA580C;
+}
+body.page-light .card-title-light { color: #0F172A; }
+body.page-light .card-text-light { color: rgba(15,23,42,0.7); }
+body.page-light .card-link { color: #EA580C; }
+
+/* Feature list */
+body.page-light .feature-list li {
+  color: #1C1917;
+  border-color: rgba(28,25,23,0.08);
+}
+body.page-light .feature-list li svg { color: #EA580C; }
+
+/* Visual block (right-side illustration) */
+body.page-light .visual-block {
+  border: 1px solid rgba(28,25,23,0.08);
+}
+body.page-light .visual-block-inner { color: #0F172A; }
+body.page-light .visual-label { color: rgba(15,23,42,0.75); }
+body.page-light .visual-sublabel { color: rgba(15,23,42,0.55); }
+body.page-light .visual-accent {
+  background: linear-gradient(90deg, #EA580C, rgba(234,88,12,0.2));
+}
+
+/* Trust bar — warm version on light pages */
+body.page-light .trust-bar {
+  background: #0F172A;
+  color: rgba(255,255,255,0.9);
+}
+
+/* Proof card */
+body.page-light .proof-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(28,25,23,0.08);
+  box-shadow: 0 2px 12px rgba(28,25,23,0.05);
+}
+body.page-light .proof-card-photo {
+  background: linear-gradient(135deg, #F5E6D3 0%, #E8D5BA 100%);
+}
+body.page-light .proof-photo-placeholder { color: rgba(28,25,23,0.35); }
+body.page-light .proof-photo-placeholder svg { color: rgba(234,88,12,0.45); }
+body.page-light .proof-quote p { color: #1C1917; }
+body.page-light .proof-quote cite { color: rgba(28,25,23,0.55); }
+
+/* FAQ */
+body.page-light .faq-item {
+  background: #FFFFFF;
+  border: 1px solid rgba(28,25,23,0.08);
+}
+body.page-light .faq-q { color: #0F172A; }
+body.page-light .faq-a { color: rgba(28,25,23,0.72); }
+
+/* Inquire */
+body.page-light .inquire-contact {
+  border-top-color: rgba(28,25,23,0.1);
+}
+body.page-light .inquire-label { color: rgba(28,25,23,0.55); }
+body.page-light .inquire-value { color: rgba(28,25,23,0.75); }
+body.page-light .inquire-value a { color: #0F172A; }
+body.page-light .inquire-icon {
+  background: rgba(234,88,12,0.12);
+  color: #EA580C;
+}
+
+/* Form (light theme) */
+body.page-light .contact-form .form-label {
+  color: rgba(28,25,23,0.85) !important;
+}
+body.page-light .contact-form .form-input,
+body.page-light .contact-form .form-textarea {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(28,25,23,0.18) !important;
+  color: #1C1917 !important;
+}
+body.page-light .contact-form .form-input:focus,
+body.page-light .contact-form .form-textarea:focus {
+  border-color: #EA580C !important;
+  outline: 3px solid rgba(234,88,12,0.15) !important;
+}
+body.page-light .form-optional { color: rgba(28,25,23,0.5); }
+body.page-light .form-consent label { color: rgba(28,25,23,0.75); }
+body.page-light .form-success {
+  background: rgba(16,185,129,0.1);
+  border-color: rgba(16,185,129,0.35);
+  color: #065F46;
+}
+body.page-light .form-success-title { color: #047857; }
+body.page-light .form-success-body { color: rgba(6,95,70,0.85); }
+body.page-light .form-error {
+  background: rgba(239,68,68,0.08);
+  border-color: rgba(239,68,68,0.3);
+  color: #B91C1C;
+}
+
+/* CTA band */
+body.page-light .cta-band {
+  background: #0F172A;
+  color: #FFFFFF;
+}
+
+/* Footer stays dark on light pages — gives the page a strong foundation */
+/* (no overrides needed — main.css footer is already dark) */
