@@ -1,0 +1,8 @@
+# Local Cloudflare Pages dev secrets
+.dev.vars
+
+# OS files
+.DS_Store
+
+# Node (if wrangler is installed locally)
+node_modules/
