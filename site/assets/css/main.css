@@ -402,7 +402,20 @@ body {
 
 .card-grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .card-grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-.card-grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card-grid-4 { grid-template-columns: 1fr; }
+
+@media (min-width: 600px) {
+  .card-grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+  .card-grid-4 { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Filler cards: decorative grid fillers, hidden on mobile/tablet */
+.card.filler { display: none; }
+@media (min-width: 900px) {
+  .card.filler { display: flex; }
+}
 
 .card {
   background: rgba(255,255,255,0.06);
